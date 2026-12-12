@@ -5,3 +5,4 @@ instance/
 db_backups/
 __pycache__/
 users.json
+uploads/
